@@ -1,6 +1,3 @@
-sed -i "s/ustc/swjtu/g" `ls`
-sed -i "s/USTC/SWJTU/g" `ls`
-
 一直在编译的过程中，latexmk等命令都是可以正常编译(相对原始模板文件，原始模板make可以正常编译，修改了部分变量名称)，但是make无法编译，一直报如下错误：
 ```bash
 xetex swjtuthesis.dtx
