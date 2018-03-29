@@ -1,3 +1,4 @@
+**版本文件**的冲突问题
 一直在编译的过程中，latexmk等命令都是可以正常编译(相对原始模板文件，原始模板make可以正常编译，修改了部分变量名称)，但是make无法编译，一直报如下错误：
 ```bash
 xetex swjtuthesis.dtx
@@ -130,11 +131,11 @@ Makefile:23: recipe for target 'main.pdf' failed
 make: *** [main.pdf] Error 12
 ```
 
-latexmk这个编译都出问题了，但是之后将```sudo apt-get remove  --purge texlive*```卸载，实现了正常编译，可能出现了包冲突。
+latexmk这个编译都出问题了，但是之后将 `sudo apt-get remove  --purge texlive*` 卸载，实现了正常编译，可能出现了包冲突。
 
 问题在于不知道怎么可以正常编译原始模板。
 
-格式问题，没有使用```%```符号，```swjtuthesis.dtx```文件问题。
+格式问题，没有使用 `%` 符号， `swjtuthesis.dtx` 文件问题。
 ```bash
 xetex swjtuthesis.dtx
 This is XeTeX, Version 3.14159265-2.6-0.99996 (TeX Live 2016) (preloaded format=xetex)
